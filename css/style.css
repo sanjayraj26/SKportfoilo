@@ -107,7 +107,7 @@ body {
   color: var(--primary-color);
 }
 
-.navbar #logo img {
+.navbar, .navbar .container, .navbar #logo { overflow: visible !important; } .navbar #logo img { object-fit: contain !important; object-position: center !important; width: auto !important; height: auto !important; max-width: 60px !important; max-height: 64px !important; display: block; margin-top: 0 !important;
   width: 55px;
   margin-top: 20px;
 }

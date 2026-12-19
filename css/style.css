@@ -365,7 +365,7 @@ body {
   position: relative;
   flex-shrink: 0;
 }
-.portfolio-img img {
+.portfolio-img img { object-fit: contain !important; object-position: top center !important;
   width: 100%;
   height: 100%;
   object-fit: cover;

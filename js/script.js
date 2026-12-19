@@ -363,7 +363,7 @@ function renderPortfolio(filter = "all") {
         <img
           src="${item.image}"
           alt="${escapeHtml(item.title)}"
-          style="width:100%;height:100%;object-fit:contain;object-position:top center;"
+          style="width:100%;height:100%;object-fit:cover;object-position:center;"
           onerror="this.parentElement.style.background='${escapedBg}';
                    this.remove();
                    this.parentElement.innerHTML='<i class=\\'fas fa-${escapedIcon}\\' style=\\'font-size:3rem;\\'></i>';"

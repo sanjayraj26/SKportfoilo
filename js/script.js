@@ -158,7 +158,7 @@ const portfolioData = [
   },
   
   {
-    title: "Chocolate ice cream cone",
+    title: "Restaurant Landing Page", category: "web", bg: "linear-gradient(135deg,#ffecd2,#fcb69f)", desc: "Hero animations, online reservation system, menu showcase", link: "https://sanjayraj26.github.io/foodk/", image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop" }, { title: "Chocolate ice cream cone",
     category: "graphic",
     bg: "linear-gradient(135deg,#667eea,#764ba2)",
     desc: "Chocolate ice-cream social media post design",
@@ -363,7 +363,7 @@ function renderPortfolio(filter = "all") {
         <img
           src="${item.image}"
           alt="${escapeHtml(item.title)}"
-          style="width:100%;height:100%;object-fit:cover;"
+          style="width:100%;height:100%;object-fit:contain;object-position:top center;"
           onerror="this.parentElement.style.background='${escapedBg}';
                    this.remove();
                    this.parentElement.innerHTML='<i class=\\'fas fa-${escapedIcon}\\' style=\\'font-size:3rem;\\'></i>';"

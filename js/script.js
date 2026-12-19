@@ -62,71 +62,59 @@ const portfolioData = [
     title: "Spotify Clone",
     category: "uiux",
     bg: "linear-gradient(135deg,#667eea,#764ba2)",
-    desc: "UX research & high-fidelity prototype for modern banking",
+    desc: "Music app UI clone designed in Figma",
     link: "https://www.figma.com/proto/PjfehLADtoZxizoDmKheJh/Untitled?node-id=188-3530&t=mQO3GckbrG4ZpVaB-1",
     image: "assets/graphics/spotify1.jpg"
   },
   {
-    title: "social media design",
+    title: "Social Media Design",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design ",
+    desc: "Social media post design",
     image: "assets/graphics/so-1.jpg"
   },
   {
-    title: "social media design",
+    title: "Social Media Design",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design, packaging system",
+    desc: "Social media creative design",
     image: "assets/graphics/so-2.jpg"
   },
   {
     title: "Business card design",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design, raven design",
+    desc: "Business card design",
     image: "assets/graphics/img-b.jpg"
   },
   {
     title: "Brochure design",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design, Brochure design",
+    desc: "Brochure design",
     image: "assets/graphics/bro-1.png"
   },
   {
-    title: "social media design",
+    title: "Social Media Design",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design, social media design",
+    desc: "Social media post design",
     image:  "assets/graphics/so-5.jpg"
   },
-  {
-    title: "Business card design",
-    category: "graphic",
-    bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design, raven design",
-    image: "assets/graphics/img-2.jpg"
-  },
-  {
-    title: "Business card design",
-    category: "graphic",
-    bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Complete brand identity, logo design, raven design",
-    image: "assets/graphics/img-b1.png"
-  },
+  
+  
   {
     title: "Flyers",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "Eco-friendly visual identity, packaging & label design",
+    desc: "Flyer design",
     image: "assets/graphics/img-14.jpg"
   },
   {
-    title: "samsung clone",
+    title: "Samsung Clone",
     category: "web",
     bg: "linear-gradient(135deg,#4facfe,#00f2fe)",
-    desc: "Custom animations, responsive layout, CMS integration",
+    desc: "Samsung website UI clone design",
     link: "https://sanjayraj26.github.io/samsung-clone/",
     image: "assets/graphics/samsung-1.jpg"
   },
@@ -134,7 +122,7 @@ const portfolioData = [
     title: "Arena Animation Clone",
     category: "uiux",
     bg: "linear-gradient(135deg,#43e97b,#38f9d7)",
-    desc: "UX research, user flows, increased conversion by 35%",
+    desc: "Arena Animation UI clone design in Figma",
     link: "https://www.figma.com/proto/G1VrtNWHKOGeXwOhb6kjWr/Untitled?node-id=5-2&t=tGK5a4AUFIGsGRPF-1",
     image: "assets/graphics/arena.jpg"
   },
@@ -142,22 +130,22 @@ const portfolioData = [
     title: "Brochure design",
     category: "graphic",
     bg: "linear-gradient(135deg,#fa709a,#fee140)",
-    desc: "3-poster festival campaign, typography focus",
+    desc: "Brochure design",
     image: "assets/graphics/bro-1.png"
   },
   {
     title: "Corporate Website",
     category: "web",
     bg: "linear-gradient(135deg,#a18cd1,#fbc2eb)",
-    desc: "Business website with modern design and CMS",
+    desc: "Corporate website design",
     link: "https://sanjayraj26.github.io/SpaceG/",
-    image: "assets/graphics/SpaceG.jpg"
+    image: "assets/graphics/spaceG.jpg"
   },
   {
-    title: "juicy",
+    title: "Juicy",
     category: "uiux",
     bg: "linear-gradient(135deg,#ff9a9e,#fecfef)",
-    desc: "Data visualization dashboard for business metrics",
+    desc: "Juicy drink UI design in Figma",
     link: "https://www.figma.com/proto/deOlh2bQnsXMSfnSJJTwEd/project-2?node-id=1-128&t=84W5GPqjLXwQaqI7-1",
     image:  "assets/graphics/colddrink.jpg"
   },
@@ -165,64 +153,57 @@ const portfolioData = [
     title: " Headphone Set",
     category: "graphic",
     bg: "linear-gradient(135deg,#a1c4fd,#c2e9fb)",
-    desc: "Complete Instagram templates, brand assets, story designs",
+    desc: "Headphone social media post design",
     image:  "assets/graphics/post-1.png"
   },
-  {
-    title: "Restaurant Landing Page",
-    category: "web",
-    bg: "linear-gradient(135deg,#ffecd2,#fcb69f)",
-    desc: "Hero animations, online reservation system, menu showcase",
-    link: "https://sanjayraj26.github.io/foodk/",
-    image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop"
-  },
+  
   {
     title: "Chocolate ice cream cone",
     category: "graphic",
     bg: "linear-gradient(135deg,#667eea,#764ba2)",
-    desc: "Set of 10 minimalist logos for various brands",
+    desc: "Chocolate ice-cream social media post design",
     image:  "assets/graphics/post-2.png"
   },
   {
     title: " Chocomint ice cream cone",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "60-page brand guideline document with visual systems",
+    desc: "Social media post design",
     image:  "assets/graphics/post-3.png"
   },
   {
     title: "Tikka social media post",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "60-page brand guideline document with visual systems",
+    desc: "Social media post design",
     image:  "assets/graphics/post-8.png"
   },
   {
     title: " Corporate social media post",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "60-page brand guideline document with visual systems",
+    desc: "Social media post design",
     image:  "assets/graphics/post-4.png"
   },
     {
     title: "Corporate social media ",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "60-page brand guideline document with visual systems",
+    desc: "Social media post design",
     image:  "assets/graphics/post-5.png"
   },
     {
     title: " Street Food social media post",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "60-page brand guideline document with visual systems",
+    desc: "Social media post design",
     image:  "assets/graphics/post-6.png"
   },
     {
     title: " Wrap Tastic social media post",
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
-    desc: "60-page brand guideline document with visual systems",
+    desc: "Social media post design",
     image:  "assets/graphics/post-7.png"
   },
   

@@ -434,8 +434,7 @@ if (contactForm) {
   contactForm.addEventListener("submit", function (e) {
     e.preventDefault();
     const name = document.getElementById("contactName")?.value || "";
-    alert(`Thank you ${name}! I'll get back to you soon.`);
-    contactForm.reset();
+    fetch("https://formsubmit.co/ajax/ssanjaykumarr3@gmail.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify({ name: name, email: document.getElementById("contactEmail")?.value || "", subject: document.getElementById("contactSubject")?.value || "", message: document.getElementById("contactMessage")?.value || "" }) }).then(function (response) { if (!response.ok) throw new Error("Failed"); alert(`Thank you ${name}! I'll get back to you soon.`); contactForm.reset(); }).catch(function () { alert("Sorry, your message could not be sent. Please email me directly at ssanjaykumarr3@gmail.com."); });
   });
 }
 

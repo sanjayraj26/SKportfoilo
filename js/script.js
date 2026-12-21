@@ -204,7 +204,7 @@ const portfolioData = [
     category: "graphic",
     bg: "linear-gradient(135deg,#f093fb,#f5576c)",
     desc: "Social media post design",
-    image:  "assets/graphics/post-7.png"
+    image:  "assets/graphics/post-7.png" }, { title: "Sale Poster Design", category: "graphic", bg: "linear-gradient(135deg,#f43f5e,#f97316)", desc: "Fashion grand sale poster design", image: "assets/graphics/sale-poster.webp" }, { title: "Digital Marketing Banner", category: "graphic", bg: "linear-gradient(135deg,#2563eb,#06b6d4)", desc: "Digital marketing banner design", image: "assets/graphics/marketing-banner.webp" }, { title: "Music Fest Banner", category: "graphic", bg: "linear-gradient(135deg,#9333ea,#ec4899)", desc: "Music festival banner design", image: "assets/graphics/music-fest-banner.webp" }, { title: "Gym Poster Design", category: "graphic", bg: "linear-gradient(135deg,#111827,#f97316)", desc: "Gym poster design", image: "assets/graphics/gym-poster.webp" }, { title: "Coffee Flyer Design", category: "graphic", bg: "linear-gradient(135deg,#92400e,#f59e0b)", desc: "Coffee flyer design", image: "assets/graphics/coffee-flyer.webp" }, { title: "Travel Banner Design", category: "graphic", bg: "linear-gradient(135deg,#0284c7,#22c55e)", desc: "Travel banner design", image: "assets/graphics/travel-banner.webp"
   },
   
   
